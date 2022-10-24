@@ -51,3 +51,10 @@ Op bovenstaand screenshot is de focus ring niet goed weergegeven voor de navigat
 
 ### Screen reader test
 De screen reader zat automatisch op de standaard taal Engels, dus de uitspraak klopte niet helemaal. Pas nadat ik handmatig de screen reader taal naar het Nederlands veranderde werkte de uitspraak zoals behoren. Toen ik ging navigeren in de lijst van de restaurantopties, werd constant na elk restaurant letterlijk "link list item" uitgesproken, dus het lijkt mij dat dat niet de bedoeling was. Daarnaast was het niet mogelijk om over de afbeelding te hoveren voor de alt text, dus de afbeelding is alleen voor presentatie. Verder werd de screen reader in de goede volgorde getoond, eerst navigatie bovenin en daarna pas de restaurantopties.
+<BR>
+
+### Interactive elements, heading en landmarks
+<img width="164" alt="image" src="https://user-images.githubusercontent.com/112856292/197506491-db3ed573-4b8d-4714-8201-0d78773e18f0.png">
+
+De interactieve elementen zoals links bevatten allemaal een hover, maar die is niet erg duidelijk aangezien het een lichtgrijze kleur is op een witte achtergrond (zie bovenstaande afbeelding). Ook verandert de cursor naar een pointer bij de hover. 
+Het probleem is echter dat het interactieve element zoals een link helemaal niet duidelijk is aangegeven zonder hover, aangezien het linkje bijvoorbeeld niet standaard underlined is.
