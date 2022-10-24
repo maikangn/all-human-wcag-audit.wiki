@@ -40,3 +40,9 @@ Echter waren er alsnog problemen ondervonden zoals: "_button, link, and menuitem
 Als een element een ontoegankelijke naam heeft, zullen screen readers automatisch een algemene naam daarvoor gebruiken, waardoor het voor screen reader gebruikers onbruikbaar wordt.
 
 # Handmatige test
+
+### Toetsenbord test <BR>
+<img width="518" alt="image" src="https://user-images.githubusercontent.com/112856292/197499266-1be8d895-8d4f-4e03-babf-e2aed66efde6.png">
+
+Op bovenstaand screenshot is de focus ring niet goed weergegeven voor de navigatie bar bij het tabben met het toetsenbord.
+
