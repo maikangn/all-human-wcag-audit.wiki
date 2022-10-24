@@ -1,0 +1,15 @@
+
+<img width="342" alt="image" src="https://user-images.githubusercontent.com/112856292/197477130-e2520f37-cbcd-472c-850a-c95d9fc5b413.png">
+<img width="576" alt="image" src="https://user-images.githubusercontent.com/112856292/197477478-65c20b87-dd7c-4e1a-96c1-fb48d2e1230b.png">
+
+De mobiele versie van Thuisbezorgd.nl scoort een 98 voor Accessibility, wat erg hoog is. De volgende punten zijn door de tests doorgekomen:
+
+* Het bevat een `<title>` element
+* Achtergrondkleur bevat een goede contrast ratio
+* `<html>` heeft een `[lang]` attribuut
+* ARIA ID's zijn uniek
+* ARIA attributen hebben valide waardes --> Screen readers kunnen geen Aria attributen interpreteren met invalide waardes.
+* De buttons hebben toegankelijke namen --> Als een button ontoegankelijk is, zullen screen readers het lezen als "button", waardoor het gebruik screen readers niet bruikbaar is.
+* `[aria-hidden="true"]` zit niet in het document `<body>` --> Screen readers werken inconsistent wanneer `[aria-hidden="true"]` in de `<body>` zit.
+
+Echter waren er alsnog problemen ondervonden zoals: "button, link, and menuitem elements do not have accessible names." 
