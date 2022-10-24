@@ -2,7 +2,9 @@
 <img width="342" alt="image" src="https://user-images.githubusercontent.com/112856292/197477130-e2520f37-cbcd-472c-850a-c95d9fc5b413.png">
 <img width="576" alt="image" src="https://user-images.githubusercontent.com/112856292/197477478-65c20b87-dd7c-4e1a-96c1-fb48d2e1230b.png">
 
-# Goede uitkomsten
+# Lighthouse Audit
+
+## Goede uitkomsten
 <BR>
 De mobiele versie van Thuisbezorgd.nl scoort een 98 voor Accessibility, wat erg hoog is. De volgende punten zijn door de tests doorgekomen:
 
@@ -30,9 +32,11 @@ De mobiele versie van Thuisbezorgd.nl scoort een 98 voor Accessibility, wat erg 
 * De `<form>` input elementen hebben bijbehorende labels
 <BR>--> Labels zijn nodig voor screen reader gebruikers om de input te kunnen identificeren, anders weten ze niet wat voor soort data input verwacht wordt.
 
-# Problemen
+## Problemen
 Echter waren er alsnog problemen ondervonden zoals: "_button, link, and menuitem elements do not have accessible names._" 
 
 ``<div class="WwnkL" role="button" tabindex="0" data-qa="multi-cuisine-tooltip-action">``
 
 Als een element een ontoegankelijke naam heeft, zullen screen readers automatisch een algemene naam daarvoor gebruiken, waardoor het voor screen reader gebruikers onbruikbaar wordt.
+
+# Handmatige test
