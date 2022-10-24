@@ -48,3 +48,6 @@ Op bovenstaand screenshot is de focus ring niet goed weergegeven voor de navigat
  <BR><BR>
 <img width="840" alt="image" src="https://user-images.githubusercontent.com/112856292/197501894-8580a845-a231-479b-889c-764bdfb46720.png">
 <BR> Voor de rest wordt er voor elke controle element een focus ring weergegeven die erg duidelijk is met een zwarte dikke border.
+
+### Screen reader test
+De screen reader zat automatisch op de standaard taal Engels, dus de uitspraak klopte niet helemaal. Pas nadat ik handmatig de screen reader taal naar het Nederlands veranderde werkte de uitspraak zoals behoren. Elke knop werd de goede functie ervan opgenoemd en niet dat er daadwerkelijk bijvoorbeeld "button" of "link" werd uitgesproken.
