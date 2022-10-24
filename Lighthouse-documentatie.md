@@ -45,4 +45,6 @@ Als een element een ontoegankelijke naam heeft, zullen screen readers automatisc
 <img width="518" alt="image" src="https://user-images.githubusercontent.com/112856292/197499266-1be8d895-8d4f-4e03-babf-e2aed66efde6.png">
 
 Op bovenstaand screenshot is de focus ring niet goed weergegeven voor de navigatie bar bij het tabben met het toetsenbord.
-
+ <BR><BR>
+<img width="840" alt="image" src="https://user-images.githubusercontent.com/112856292/197501894-8580a845-a231-479b-889c-764bdfb46720.png">
+<BR> Voor de rest wordt er voor elke controle element een focus ring weergegeven die erg duidelijk is met een zwarte dikke border.
