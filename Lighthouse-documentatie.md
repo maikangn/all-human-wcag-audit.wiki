@@ -57,4 +57,4 @@ De screen reader zat automatisch op de standaard taal Engels, dus de uitspraak k
 <img width="164" alt="image" src="https://user-images.githubusercontent.com/112856292/197506491-db3ed573-4b8d-4714-8201-0d78773e18f0.png">
 
 De interactieve elementen zoals links bevatten allemaal een hover, maar die is niet erg duidelijk aangezien het een lichtgrijze kleur is op een witte achtergrond (zie bovenstaande afbeelding). Ook verandert de cursor naar een pointer bij de hover. 
-Het probleem is echter dat het interactieve element zoals een link helemaal niet duidelijk is aangegeven zonder hover, aangezien het linkje bijvoorbeeld niet standaard underlined is.
+Het probleem is echter dat het interactieve element zoals een link helemaal niet duidelijk is aangegeven zonder hover, aangezien het linkje bijvoorbeeld niet standaard underlined is en dat is niet handig voor touchscreen apparaten.
