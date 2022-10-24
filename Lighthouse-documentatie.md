@@ -1,11 +1,14 @@
 
 <img width="342" alt="image" src="https://user-images.githubusercontent.com/112856292/197477130-e2520f37-cbcd-472c-850a-c95d9fc5b413.png">
 <img width="576" alt="image" src="https://user-images.githubusercontent.com/112856292/197477478-65c20b87-dd7c-4e1a-96c1-fb48d2e1230b.png">
-
+<BR>
 De mobiele versie van Thuisbezorgd.nl scoort een 98 voor Accessibility, wat erg hoog is. De volgende punten zijn door de tests doorgekomen:
 
 * Het bevat een `<title>` element
+<BR>--> De titel geeft screen reader gebruikers een duidelijk overzicht van de pagina. Daarnaast is het ook goed voor gebruikers van zoekmachines om te bepalen of een pagina relevant is naar hun zoekopdracht
+
 * Achtergrondkleur bevat een goede contrast ratio
+<BR>--> Een laag contrast tekst is moeilijk of onmogelijk te lezen voor veel gebruikers
 
 * `<html>` heeft een `[lang]` attribuut 
 <BR>--> Anders neemt de screen reader aan dat de pagina de standaard taal gebruikt en mocht dat niet het geval zijn, zal de screen reader de tekst op de pagina niet goed kunnen tonen
