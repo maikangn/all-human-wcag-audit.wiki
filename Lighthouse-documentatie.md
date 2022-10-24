@@ -6,10 +6,20 @@ De mobiele versie van Thuisbezorgd.nl scoort een 98 voor Accessibility, wat erg 
 
 * Het bevat een `<title>` element
 * Achtergrondkleur bevat een goede contrast ratio
-* `<html>` heeft een `[lang]` attribuut
-* ARIA ID's zijn uniek
-* ARIA attributen hebben valide waardes --> Screen readers kunnen geen Aria attributen interpreteren met invalide waardes.
-* De buttons hebben toegankelijke namen --> Als een button ontoegankelijk is, zullen screen readers het lezen als "button", waardoor het gebruik screen readers niet bruikbaar is.
-* `[aria-hidden="true"]` zit niet in het document `<body>` --> Screen readers werken inconsistent wanneer `[aria-hidden="true"]` in de `<body>` zit.
+
+* `<html>` heeft een `[lang]` attribuut 
+<BR>--> Anders neemt de screen reader aan dat de pagina de standaard taal gebruikt en mocht dat niet het geval zijn, zal de screen reader de tekst op de pagina niet goed kunnen tonen
+
+* ARIA ID's zijn uniek 
+<BR>--> De ID waardes die gebruikt worden in ARIA mogen niet meer dan een keer gebruikt worden in hetzelfde document om het verschil tussen elk element te tonen
+
+* ARIA attributen hebben valide waardes 
+<BR>--> Screen readers kunnen geen Aria attributen interpreteren met invalide waardes.
+
+* De buttons hebben toegankelijke namen 
+<BR>--> Als een button ontoegankelijk is, zullen screen readers het lezen als "button", waardoor het gebruik screen readers niet bruikbaar is.
+
+* `[aria-hidden="true"]` zit niet in het document `<body>` 
+<BR>--> Screen readers werken inconsistent wanneer `[aria-hidden="true"]` in de `<body>` zit.
 
 Echter waren er alsnog problemen ondervonden zoals: "button, link, and menuitem elements do not have accessible names." 
