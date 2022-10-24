@@ -25,4 +25,7 @@ De mobiele versie van Thuisbezorgd.nl scoort een 98 voor Accessibility, wat erg 
 * `[aria-hidden="true"]` zit niet in het document `<body>` 
 <BR>--> Screen readers werken inconsistent wanneer `[aria-hidden="true"]` in de `<body>` zit.
 
+* De `<form>` input elementen hebben bijbehorende labels
+<BR>--> Labels zijn nodig voor screen reader gebruikers om de input te kunnen identificeren, anders weten ze niet wat voor soort data input verwacht wordt.
+
 Echter waren er alsnog problemen ondervonden zoals: "button, link, and menuitem elements do not have accessible names." 
