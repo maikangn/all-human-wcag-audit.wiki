@@ -38,7 +38,7 @@ Echter waren er alsnog problemen ondervonden zoals: "_button, link, and menuitem
 
 ``<div class="WwnkL" role="button" tabindex="0" data-qa="multi-cuisine-tooltip-action">``
 
-Als een element een ontoegankelijke naam heeft, zullen screen readers automatisch een algemene naam daarvoor gebruiken, waardoor het voor screen reader gebruikers onbruikbaar wordt.
+Als een element een ontoegankelijke naam heeft, zullen screen readers automatisch een algemene naam daarvoor gebruiken, waardoor het voor screen reader gebruikers onbruikbaar wordt. In dit geval mist er een waarde dus daarom kan er geen element gevonden worden.
 
 # Handmatige test
 
@@ -59,5 +59,8 @@ De screen reader zat automatisch op de standaard taal Engels, dus de uitspraak k
 
 De interactieve elementen zoals links bevatten allemaal een hover, maar die is niet erg duidelijk aangezien het een lichtgrijze kleur is op een witte achtergrond (zie bovenstaande afbeelding). Ook verandert de cursor naar een pointer bij de hover. 
 Het probleem is echter dat het interactieve element zoals een link helemaal niet duidelijk is aangegeven zonder hover, aangezien het linkje bijvoorbeeld niet standaard underlined is en dat is niet handig voor touchscreen apparaten.
+<BR><BR>
 
-Voor de heading start de screen reader gelijk met de "header" hardop lezen, namelijk op het Thuisbezorgd logo.
+<img width="786" alt="image" src="https://user-images.githubusercontent.com/112856292/199010384-5562d0f3-992b-4a97-bc0b-c679b5cc15af.png">
+<BR>
+Zoals te zien kloppen de H1 en H2 headings niet, er staat dat er en heading mist. Voor de rest is alles compleet.
