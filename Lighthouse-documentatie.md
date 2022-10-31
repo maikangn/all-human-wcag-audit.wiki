@@ -1,5 +1,6 @@
 
-<img width="342" alt="image" src="https://user-images.githubusercontent.com/112856292/197477130-e2520f37-cbcd-472c-850a-c95d9fc5b413.png">
+<img width="1278" alt="image" src="https://user-images.githubusercontent.com/112856292/199007781-ddcbcdb3-12ba-4854-9fb7-a8a35c0c2c95.png">
+
 <img width="576" alt="image" src="https://user-images.githubusercontent.com/112856292/197477478-65c20b87-dd7c-4e1a-96c1-fb48d2e1230b.png">
 
 # Lighthouse Audit
