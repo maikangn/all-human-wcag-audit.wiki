@@ -51,7 +51,7 @@ Op bovenstaand screenshot is de focus ring niet goed weergegeven voor de navigat
 <BR> Voor de rest wordt er voor elke controle element een focus ring weergegeven die erg duidelijk is met een zwarte dikke border.
 
 ### Screen reader test
-De screen reader zat automatisch op de standaard taal Engels, dus de uitspraak klopte niet helemaal. Pas nadat ik handmatig de screen reader taal naar het Nederlands veranderde werkte de uitspraak zoals behoren. Toen ik ging navigeren in de lijst van de restaurantopties, werd constant na elk restaurant letterlijk "link list item" uitgesproken, dus het lijkt mij dat dat niet de bedoeling was. Daarnaast was het niet mogelijk om over de afbeelding te hoveren voor de alt text, dus de afbeelding is alleen voor presentatie. Verder werd de screen reader in de goede volgorde getoond, eerst navigatie bovenin en daarna pas de restaurantopties.
+De screen reader zat automatisch op de standaard taal Engels, dus de uitspraak klopte niet helemaal. Pas nadat ik handmatig de screen reader taal naar het Nederlands veranderde werkte de uitspraak zoals behoren. Toen ik ging navigeren in de lijst van de restaurantopties, werd constant na elk restaurant letterlijk "Toon menu voor favoriete restaurant [restaurantnaam]" uitgesproken, dus dat is zeker niet de bedoeling, want niet elk restaurant is per se een favoriet. Daarnaast was het niet mogelijk om over de afbeelding te hoveren voor de alt text, dus de afbeelding is alleen voor presentatie. Verder werd de screen reader in de goede volgorde getoond, eerst navigatie bovenin en daarna pas de restaurantopties.
 <BR>
 
 ### Interactive elements, heading en landmarks
@@ -63,4 +63,4 @@ Het probleem is echter dat het interactieve element zoals een link helemaal niet
 
 <img width="786" alt="image" src="https://user-images.githubusercontent.com/112856292/199010384-5562d0f3-992b-4a97-bc0b-c679b5cc15af.png">
 <BR>
-Zoals te zien kloppen de H1 en H2 headings niet, er staat dat er en heading mist. Voor de rest is alles compleet.
+Zoals te zien kloppen de H1 en H2 headings niet, er staat dat er een heading mist. Voor de rest is alles compleet.
